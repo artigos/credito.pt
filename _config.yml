@@ -1,5 +1,9 @@
+title: Crédito.pt
+description: "Guias e informação independente sobre crédito habitação, crédito pessoal, crédito automóvel, crédito consolidado e cartões de crédito em Portugal."
+url: "https://credito.pt"
 permalink: /:title/
 post_dirs: false
 markdown: kramdown
-gems:
+ga4_id: "G-Q4CMWMH0VZ"
+plugins:
   - jekyll-sitemap
