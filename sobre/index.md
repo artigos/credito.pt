@@ -27,7 +27,3 @@ Os guias atualizados do Crédito.pt baseiam-se em documentação pública e regu
 * Legislação nacional publicada em Diário da República.
 
 Antes de contratar qualquer financiamento, consulte sempre a **FIN** (crédito ao consumo) ou a **FINE** (crédito habitação) junto de instituições financeiras ou intermediários de crédito devidamente autorizados pelo Banco de Portugal.
-
-## Contacto
-
-Para sugestões, correções editoriais ou pedidos comerciais, contacte-nos através de **info@credito.pt**.
