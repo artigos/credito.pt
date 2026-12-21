@@ -8,7 +8,7 @@ last_modified_at: 2026-12-21
 
 # {{ page.title }}
 
-Jovens até aos **35 anos** que comprem a primeira habitação própria e permanente ([HPP](/siglas/)) em Portugal podem acumular dois apoios distintos: a **Garantia Pública** (que permite financiamento bancário até 100% sem entrada inicial) e a **isenção de IMT Jovem e Imposto do Selo** (que reduz fortemente os custos na escritura).
+Jovens até aos **35 anos** que comprem a primeira habitação própria e permanente ([HPP](/siglas/#hpp)) em Portugal podem acumular dois apoios distintos: a **Garantia Pública** (que permite financiamento bancário até 100% sem entrada inicial) e a **isenção de IMT Jovem e Imposto do Selo** (que reduz fortemente os custos na escritura).
 
 ## 1. Garantia Pública no Crédito Habitação (até 100% LTV)
 
@@ -23,7 +23,7 @@ Em regra, o Banco de Portugal limita o financiamento de HPP a **90%** do valor d
 * **Situação regularizada:** sem dívidas às Finanças nem à Segurança Social;
 * **Sem uso anterior:** nunca ter beneficiado desta garantia do Estado.
 
-**Atenção à taxa de esforço:** financiar 100% significa pedir mais capital e pagar uma prestação mensal mais alta. A aprovação continua a depender da análise de solvabilidade do banco e dos limites de [DSTI](/siglas/) do Banco de Portugal.
+**Atenção à taxa de esforço:** financiar 100% significa pedir mais capital e pagar uma prestação mensal mais alta. A aprovação continua a depender da análise de solvabilidade do banco e dos limites de [DSTI](/siglas/#dsti) do Banco de Portugal.
 
 ## 2. IMT Jovem e Imposto do Selo (Limites 2026)
 

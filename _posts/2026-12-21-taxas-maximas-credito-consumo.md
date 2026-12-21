@@ -8,7 +8,7 @@ last_modified_at: 2026-12-21
 
 # {{ page.title }}
 
-Em Portugal, os bancos e instituições financeiras não podem cobrar juros sem limite no crédito ao consumo. Ao abrigo do **Decreto-Lei n.º 133/2009**, o **Banco de Portugal** publica todos os trimestres as **taxas máximas de TAEG** que cada tipo de contrato pode praticar. Qualquer contrato assinado com uma [TAEG](/siglas/) acima do limite em vigor nesse trimestre é considerado usurário.
+Em Portugal, os bancos e instituições financeiras não podem cobrar juros sem limite no crédito ao consumo. Ao abrigo do **Decreto-Lei n.º 133/2009**, o **Banco de Portugal** publica todos os trimestres as **taxas máximas de TAEG** que cada tipo de contrato pode praticar. Qualquer contrato assinado com uma [TAEG](/siglas/#taeg) acima do limite em vigor nesse trimestre é considerado usurário.
 
 ## Que créditos têm taxa máxima legal
 
@@ -17,7 +17,7 @@ Os limites trimestrais do Banco de Portugal dividem-se em três grandes categori
 | Categoria | Subcategorias avaliadas pelo BdP |
 |---|---|
 | **Crédito Pessoal** | Finalidade Educação, Saúde, Energias Renováveis e Locação Financeira de Equipamentos (limites mais baixos) vs. Outros Créditos Pessoais (multifinalidades, obras, lar, [consolidado sem hipoteca](/credito-consolidado/)). |
-| **Crédito Automóvel** | Locação financeira ou [ALD](/siglas/) (novos e usados) vs. Crédito com reserva de propriedade e outros (novos e usados). Carros novos têm tetos inferiores aos usados. |
+| **Crédito Automóvel** | Locação financeira ou [ALD](/siglas/#ald) (novos e usados) vs. Crédito com reserva de propriedade e outros (novos e usados). Carros novos têm tetos inferiores aos usados. |
 | **Cartões e Linhas de Crédito** | Cartões de crédito, linhas de crédito, contas correntes bancárias e facilidades de descoberto (têm habitualmente os tetos de TAEG mais elevados do mercado). |
 
 ## Como são calculadas pelo Banco de Portugal

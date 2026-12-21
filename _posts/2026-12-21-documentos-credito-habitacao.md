@@ -8,7 +8,7 @@ last_modified_at: 2026-12-21
 
 # {{ page.title }}
 
-Para analisar um pedido de [crédito habitação](/credito-habitacao/) e emitir a [FINE](/siglas/), os bancos em Portugal pedem documentação sobre a identificação dos titulares, os rendimentos e o imóvel. Reunir tudo num único PDF organizado antes de falar com os bancos acelera a pré-aprovação em vários dias.
+Para analisar um pedido de [crédito habitação](/credito-habitacao/) e emitir a [FINE](/siglas/#fine), os bancos em Portugal pedem documentação sobre a identificação dos titulares, os rendimentos e o imóvel. Reunir tudo num único PDF organizado antes de falar com os bancos acelera a pré-aprovação em vários dias.
 
 ## 1. Documentos pessoais (todos os titulares)
 

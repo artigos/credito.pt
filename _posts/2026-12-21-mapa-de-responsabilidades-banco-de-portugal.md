@@ -8,7 +8,7 @@ last_modified_at: 2026-12-21
 
 # {{ page.title }}
 
-O **Mapa de Responsabilidades de Crédito** (emitido pela [CRC](/siglas/) do Banco de Portugal) é um documento gratuito onde constam todos os créditos ativos, cartões de crédito, descobertos e eventuais montantes em atraso associados ao seu NIF. Os bancos exigem este documento em quase todos os pedidos de crédito habitação, pessoal, automóvel ou consolidado.
+O **Mapa de Responsabilidades de Crédito** (emitido pela [CRC](/siglas/#crc) do Banco de Portugal) é um documento gratuito onde constam todos os créditos ativos, cartões de crédito, descobertos e eventuais montantes em atraso associados ao seu NIF. Os bancos exigem este documento em quase todos os pedidos de crédito habitação, pessoal, automóvel ou consolidado.
 
 ## Como tirar o Mapa de Responsabilidades passo a passo
 
@@ -27,7 +27,7 @@ O pedido é online, imediato e gratuito:
 | **Montante em dívida** | Capital efetivamente em dívida à data de referência do mapa. |
 | **Montante potencial** | Linhas de crédito ou plafond de cartão de crédito disponível mas ainda não utilizado. |
 | **Montante em incumprimento** | Prestações vencidas e não pagas. Qualquer valor aqui bloqueia quase sempre novos pedidos de crédito. |
-| **Prestação mensal** | Valor mensal reportado, usado pelos bancos para calcular a sua [taxa de esforço (DSTI)](/siglas/). |
+| **Prestação mensal** | Valor mensal reportado, usado pelos bancos para calcular a sua [taxa de esforço (DSTI)](/siglas/#dsti). |
 
 ## Erros comuns e prazos de atualização
 

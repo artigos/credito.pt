@@ -19,7 +19,7 @@ Transferir o [crédito habitação](/credito-habitacao/) para outro banco consis
 | **Escritura / DPA e registo predial** | 500 € a 900 € | Frequentemente suportados pelo novo banco (por vezes sujeitos a permanência de 3 a 5 anos). |
 | **Distrate da hipoteca antiga** | ~50 € a 100 € | Emitido pelo banco atual (prazo legal até 14 dias úteis após pedido). |
 
-Confirme sempre por escrito na [FINE](/siglas/) se o apoio aos custos tem **cláusula de reembolso** caso transfira novamente o crédito nos anos seguintes.
+Confirme sempre por escrito na [FINE](/siglas/#fine) se o apoio aos custos tem **cláusula de reembolso** caso transfira novamente o crédito nos anos seguintes.
 
 ## Passo a passo da transferência
 

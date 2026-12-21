@@ -7,7 +7,7 @@ overview: true
 
 ## Crédito Consolidado
 
-Guias práticos sobre como juntar vários empréstimos (cartões de crédito, crédito pessoal e automóvel) numa única mensalidade. Perceba [o que é o crédito consolidado](/o-que-e-o-credito-consolidado/), as diferenças entre consolidação com e sem hipoteca e o impacto real do prazo no custo total de juros ([MTIC](/siglas/)).
+Guias práticos sobre como juntar vários empréstimos (cartões de crédito, crédito pessoal e automóvel) numa única mensalidade. Perceba [o que é o crédito consolidado](/o-que-e-o-credito-consolidado/), as diferenças entre consolidação com e sem hipoteca e o impacto real do prazo no custo total de juros ([MTIC](/siglas/#mtic)).
 
 <span class="latest-article">Últimos artigos</span>
 

@@ -7,7 +7,7 @@ overview: true
 
 ## Crédito Pessoal
 
-Informação independente sobre crédito pessoal em Portugal: o que comparar na FIN ([TAEG e MTIC](/siglas/)), como verificar as [taxas máximas trimestrais do Banco de Portugal](/taxas-maximas-credito-consumo/), como obter o [Mapa de Responsabilidades](/mapa-de-responsabilidades-banco-de-portugal/) e quais os cuidados antes de pedir financiamento rápido ou online.
+Informação independente sobre crédito pessoal em Portugal: o que comparar na FIN ([TAEG](/siglas/#taeg) e [MTIC](/siglas/#mtic)), como verificar as [taxas máximas trimestrais do Banco de Portugal](/taxas-maximas-credito-consumo/), como obter o [Mapa de Responsabilidades](/mapa-de-responsabilidades-banco-de-portugal/) e quais os cuidados antes de pedir financiamento rápido ou online.
 
 <span class="latest-article">Últimos artigos</span>
 
