@@ -1,7 +1,8 @@
 ---
 layout: default
-title: Crédito pessoal credibom
-categories: [cartao]
+title: Crédito pessoal Credibom
+description: "Saiba como funciona o crédito pessoal do Banco Credibom em Portugal, quais os requisitos e o que deve comparar na FIN antes de contratar."
+categories: [pessoal]
 ---
 
 # {{ page.title }}
@@ -33,7 +34,7 @@ Além disso, este crédito tem a vantagem de que o cliente o pode liquidar a qua
 
 ## Em que consiste o crédito pessoal credibom?
 
-O crédito pessoal credibom é um serviço que promete adaptar-se às suas necessidades e às possibilidades do seu orçamento familiar. Assim sendo, a TAEG (Taxa Anual efetiva Anual) varia consoante o montante e a duração do crédito que pretende de modo a tentar tornar todo o processo mais favorável para si.
+O crédito pessoal Credibom adapta-se às diferentes finalidades do orçamento familiar. A TAEG (Taxa Anual de Encargos Efetiva Global) varia consoante a finalidade, o montante e o prazo escolhidos, sendo sempre apresentada na Ficha de Informação Normalizada (FIN) antes da contratação.
 
 ## Quais são as vantagens do crédito pessoal credibom?
 
@@ -49,8 +50,4 @@ O crédito pessoal credibom tem vantagens muito atrativas para os seus clientes.
 
 ## Simulador de crédito credibom
 
-Também é possível fazer a simulação deste tipo de crédito no site online da credibom. Para tal deverá escolher o tipo de crédito (neste caso pessoal), colocar o montante e o prazo. Para fazer a simulação [clique aqui](http://www.credibom.pt/pt/).
-
-Não se esqueça sempre de que a simulação do crédito é um passo essencial para todas as pessoas que estejam a pensar em fazer um.
-
-Já alguma vez contraiu um crédito pessoal? Já conhecia o crédito pessoal credibom? Considera-o um bom crédito? Deixe aqui a sua opinião ou possíveis questões.
+Também é possível fazer a simulação deste tipo de crédito no site oficial do Banco Credibom em [credibom.pt](https://www.credibom.pt/). Compare sempre a TAEG e o MTIC com outras instituições antes de decidir. Veja também o nosso guia sobre como encontrar um [crédito pessoal mais barato](/credito-pessoal-mais-barato/).

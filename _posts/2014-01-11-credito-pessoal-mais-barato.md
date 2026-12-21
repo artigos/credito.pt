@@ -12,13 +12,9 @@ Em época de crise o crédito pessoal é uma solução cada vez mais adotada par
 
 Existem inúmeros casos de produtos necessários que nem sempre é possível pagar a pronto. Por exemplo um computador, mobiliário, viagens ou outros bens e serviços. Caso esse produto seja realmente necessário e não tenha dinheiro suficiente para o comprar, o melhor mesmo é recorrer a um crédito pessoal.
 
-## O que é a TAE?
+## Qual é a diferença entre TAN e TAEG?
 
-Quanto mais pequena for a taxa anual efetiva (TAE), mais barato será o empréstimo. Esta taxa inclui todos os encargos, menos os prémios de seguro. Por isso, é recomendado que se informe sobre os prémios de seguro associados ao crédito antes de se decidir.
-
-## Qual é a diferença entre a TAE e a TAEG?
-
-Caso o seu crédito pessoal tenha mencionado TAEG (Taxa Anual efetiva Anual) e não TAE isso quer dizer que os encargos com prémios de seguro já estão contemplados no valor.
+A **TAN (Taxa Anual Nominal)** reflete apenas os juros base do empréstimo. Já a **TAEG (Taxa Anual de Encargos Efetiva Global)** inclui juros, comissões, impostos e seguros exigidos, sendo o indicador mais fiável para comparar propostas entre diferentes bancos. Deve ainda confirmar o **MTIC (Montante Total Imputado ao Consumidor)** na FIN.
 
 ## Como encontrar um crédito pessoal mais barato
 
@@ -32,6 +28,6 @@ Caso já seja titular de produtos financeiros ou esteja a pensar em investir nes
 
 Pedir um crédito online tem a vantagem de poder “escapar” um pouco a toda a burocracia habitual associada a este tipo de processos. Conseguindo obter assim um crédito de uma forma muito mais rápida e cómoda. Contudo, uma vez que todo o processo é muito mais facilitado, as taxas de juros tendem a ser superiores às praticadas nas instituições financeiras. Assim sendo, se procura um crédito pessoal barato provavelmente não o irá encontrar no mundo online.
 
-## A deco dá-lhe uma ajuda
+## A DECO PROteste dá-lhe uma ajuda
 
-Em caso de dúvida a deco é sempre uma boa ajuda para defender os direitos do consumidor e para o ajudar a simular qual o melhor banco para si, segundo o crédito pessoal que pretende. Para mais informações [clique aqui](http://www.deco.proteste.pt/dinheiro/nc/simule-e-poupe/credito-pessoal-melhor-banco).
+Em caso de dúvida, a DECO PROteste disponibiliza guias de defesa do consumidor e comparadores em [deco.proteste.pt](https://www.deco.proteste.pt/dinheiro/credito-pessoal). Consulte também as taxas máximas trimestrais publicadas pelo Banco de Portugal antes de contratar.

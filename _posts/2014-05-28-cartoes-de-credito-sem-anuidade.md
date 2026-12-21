@@ -34,27 +34,17 @@ Em Portugal, são diversas as instituições bancárias que disponibilizam um ca
 
 Como já foi referido em cima, esta opção poderá não estar disponível para todos os clientes e também poderão incluir outro tipo de obrigações que não seja o pagamento de uma anuidade, como a contratação de outros serviços, a obrigatoriedade do uso de um determinado montante anual de crédito, etc.
 
-Vejamos então uma lista de vários cartões de crédito sem anuidade que poderá encontrar no mercado bancário Português:
+Vejamos alguns exemplos de instituições que frequentemente disponibilizam cartões de crédito sem comissão de disponibilização (anuidade) em Portugal, sujeitos às condições em vigor de cada banco:
 
-* Banif Simple;
-* Barclaycard Gold;
-* Barclaycard Classic;
-* BES Verde;
-* Unibanco Atitude;
-* Caixa Classic;
-* Prestige do Millenium BCP;
+* Unibanco (por exemplo, gama Unibanco sem anuidade);
+* Cetelem Black Plus;
+* Wizink (sujeito às condições da gama);
+* ActivoBank Classic;
+* Banco CTT (cartão de crédito sem anuidade na conta base);
+* Universo (cartão de crédito associado a compras);
 
-## Exemplos de cartões de crédito sem anuidade no Brasil
+Confirme sempre o preçário atualizado, a **TAEG** e a existência de eventuais condições de utilização mínima antes de aderir. Para evitar pagar juros, configure o pagamento a **100% no final do mês**.
 
-No Brasil também existem várias entidades bancárias que oferecem vários cartões de crédito sem anuidade.
+Se ainda está a comparar alternativas, veja também o nosso guia sobre como [escolher o melhor cartão de crédito]({% post_url 2014-05-26-escolher-o-melhor-cartao-de-credito %}).
 
-Em baixo deixamos alguns dos principais exemplos deste tipo de serviço no mercado Brasileiro:
-
-* Santander Free;
-* Petrobras Visa Internacional;
-* Hipercard;
-* Cartão de Crédito Saraiva;
-
-Se pretende adquirir um destes serviços e possui dúvidas, veja o nosso artigo sobre como [escolher o melhor cartão de crédito]({% post_url 2014-05-26-escolher-o-melhor-cartao-de-credito %}).
-
-Fale com o seu gestor de conta e veja quais as soluções que o seu banco lhe oferece. Poderá sempre analisar o mercado e comparar com os serviços dos restantes bancos para o ajudar a tomar a melhor decisão.
+Fale com o seu banco e compare sempre a FIN de várias entidades autorizadas pelo Banco de Portugal antes de decidir.

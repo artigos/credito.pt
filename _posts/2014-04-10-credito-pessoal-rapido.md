@@ -21,11 +21,16 @@ Contudo é importante salientar que com a adquisição deste tipo de crédito te
 Por norma, todos os bancos possuem a opção de crédito pessoal, contudo nem todos trabalham com crédito pessoal rápido, por isso é importante que analise bem todos os bancos para que assim possa ver se realmente compensa o crédito pessoal rápido em comparação ao crédito direto, em diferentes bancos.  Os bancos ou instituições financeiras possuem todos, uma opção de crédito pessoal, contudo uns são mais rápidos do que outros na sua resposta. Assim poderá recorrer a um destes bancos, nunca se esqueça de comparar bem todos os bancos:
 
 * Caixa Geral de Depósitos;
-* Banif;
-* Millennium;
-* Credibom;
+* Millennium bcp;
+* ActivoBank;
+* Santander;
+* Banco CTT;
+* Banco Credibom;
 * Cofidis;
-* Entre outros;
+* Cetelem;
+* Entre outras instituições autorizadas pelo Banco de Portugal.
+
+Antes de pedir um crédito pessoal rápido, compare sempre a TAEG e o MTIC e veja também o nosso guia sobre como encontrar um [crédito pessoal mais barato](/credito-pessoal-mais-barato/).
 
 ## Cuidados a ter
 

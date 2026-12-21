@@ -1,53 +1,47 @@
 ---
 layout: default
 title: Qual o melhor banco para pedir um crédito habitação?
+description: "Saiba como escolher o melhor banco para crédito habitação em Portugal: compare FINE, TAEG, MTIC, spread, seguros fora do banco e taxa mista."
 categories: [habitacao]
 ---
 
 # {{ page.title }}
 
-Uma grande parte das pessoas já equacionou ou equaciona fazer um crédito habitação. Atualmente este é um procedimento considerado normal para todas as pessoas que pensam em comprar caso. Por isso mesmo o número de ofertas de crédito habitação é cada vez maior e no meio de tantas opções fica difícil saber qual a melhor para determinada situação pessoal e financeira.
+Não existe um único "melhor banco" para todos os compradores de casa em Portugal. O banco mais barato para um casal com 20% de entrada pode não ser o mais competitivo para um jovem até 35 anos a usar a Garantia Pública ou para quem prefere taxa mista a 2 ou 5 anos.
 
-Assim sendo, neste artigo vamos ajudá-lo a perceber qual o melhor banco para pedir um crédito habitação.
+A forma correta de encontrar a melhor oferta é comparar propostas vinculativas (**FINE**) segundo critérios objetivos, e não apenas pelo spread anunciado na publicidade.
 
-## Como saber qual é o melhor banco para pedir um crédito habitação?
+## 5 fatores que realmente determinam o melhor crédito habitação
 
-Com tanta oferta torna-se complicado saber por qual delas optar. No entanto, existem três pontos chaves que podem ajudar a descartar muitas ofertas. São eles:
+### 1. TAEG e MTIC na FINE (não olhe só para o spread)
+Dois bancos podem oferecer exatamente o mesmo spread (por exemplo, 0,70%), mas ter custos totais muito diferentes devido a comissões de manutenção de conta, cartões obrigatórios e seguros. Na **FINE (Ficha de Informação Normalizada Europeia)** compare sempre:
 
-* Pesquisa do mercado;
-* Comparação de encargos;
-* Negociação das condições do crédito.
+* **TAEG (Taxa Anual de Encargos Efetiva Global):** engloba juros, comissões, impostos e seguros exigidos;
+* **MTIC (Montante Total Imputado ao Consumidor):** o valor total exato que pagará até ao final do contrato.
 
-Além disso deve ter sempre em conta fatores como:
+### 2. Seguros de vida e multirriscos (dentro vs. fora do banco)
+Muitas bonificações de spread obrigam a contratar o seguro de vida e o seguro multirriscos no banco. Em vários casos, o prémio do seguro do banco é bastante mais caro do que numa seguradora externa. Peça sempre duas simulações ao mesmo banco: **com seguros no banco** vs. **com seguros fora do banco** (mesmo que o spread suba ligeiramente) e compare o custo total anual.
 
-* TAE (taxa anual efetiva);
-* Spread (margem de lucro que o banco arrecada ao fazer o empréstimo);
-* Despesas do processo.
+### 3. Tipo de taxa: variável, fixa ou mista
+* **Taxa variável:** [Euribor](/taxas-euribor/) (3, 6 ou 12 meses) + spread. Beneficia de descidas de juros, mas expõe o orçamento a subidas;
+* **Taxa fixa:** mesma prestação durante todo o contrato, com maior tranquilidade mas normalmente taxa inicial mais elevada;
+* **Taxa mista:** taxa fixa durante um período inicial (2, 3 ou 5 anos) passando depois a variável. Tem sido uma das opções mais competitivas em Portugal.
 
-## Pense no seu orçamento familiar
+### 4. Comissões iniciais e de manutenção de conta
+Compare custos de estudo de processo, avaliação do imóvel, formalização e a comissão mensal da conta à ordem associada ao empréstimo. Alguns bancos digitais ou em campanha oferecem isenção de comissões de avaliação ou de manutenção de conta.
 
-Outra dica útil para aliviar o peso do crédito é aumentar o período pelo qual o vai contrair. Muitas vezes aumentando o prazo do crédito habitação torna-se mais fácil pagar todas as prestações. Representando assim um esforço mais suportável para o orçamento familiar.
+### 5. Flexibilidade na amortização e transferência
+Verifique a comissão de reembolso antecipado: em Portugal, a comissão legal máxima é de **0,5%** em contratos de taxa variável e de **2%** em contratos de taxa fixa (salvo eventuais isenções temporárias em vigor por lei).
 
-## Analise a TAE
+## O seu banco habitual raramente dá a melhor oferta à primeira
 
-Além disso, quando mais baixa for a TAE mais barato será o seu crédito. Pode ainda negociar com o seu banco devido a algum tipo de bonificação. Todos os clientes têm o direito de “regatear” até chegar ao crédito final.
+Muitos clientes começam pelo banco onde já têm conta e aceitam a primeira proposta por comodidade. Na prática, os bancos oferecem frequentemente condições mais agressivas para captar novos clientes.
 
-## Compare as taxas
+**Estratégia prática:** peça pelo menos **3 a 4 simulações formais** (por exemplo, combinando bancos tradicionais como CGD, Millennium bcp, Santander, BPI ou Novobanco com opções como Bankinter, ActivoBank ou Banco CTT, ou recorrendo a um intermediário de crédito registado no Banco de Portugal, cujo serviço é gratuito para o cliente). Leve a melhor proposta externa ao seu banco atual e negoceie.
 
-Compare a TAER (taxa anual efetiva revista) com a TAE. Caso a primeira taxa seja mais baixa do que a segunda, então esse é um crédito no qual vale a pena apostar.
+## Checklist rápida antes de decidir
 
-## Negociei com o seu banco habitual
-
-Regra geral é mais fácil, mais barato e confortável pedir um crédito num banco do qual já é cliente habitual. Uma vez que tem mais regalias e maior poder de negociação.
-
-## Avalie várias opções
-
-O primeiro pensamento é sempre ou quase sempre optar pelo seu banco habitual. No entanto, se vir que eles não são flexíveis e que as ofertas não lhe agradam o melhor mesmo é procurar outras opções. Até porque existem inúmeros bancos a oferecer este tipo de serviços. Assim sendo, é recomendado que faça uma vasta pesquisa de mercado antes de se decidir pelo banco que oferece o melhor crédito habitação.
-
-## Faça várias simulações
-
-Fazer simulações é sempre a alternativa mais fácil e prática para saber qual o melhor crédito para si. Por isso tente várias opções e descubra qual é a mais indicada para o seu caso em específico.
-
-Quando fizer as simulações faça sempre a contar com possíveis subidas da taxa de juro. Neste caso em especial nada deve ser deixado ao acaso e deve estar preparado para todos os eventuais cenários.
-
-Para si qual considera ser o melhor crédito habitação e banco para o fazer? Já recorreu ou pensar optar por um crédito deste género? Partilhe connosco a sua opinião.
+* Confirmou o **LTV** (até 90% para habitação própria permanente, ou até 100% com Garantia Pública para jovens elegíveis até 35 anos)?
+* Testou a sua taxa de esforço com uma subida simulada da Euribor?
+* Comparou o **MTIC total** incluindo seguros e comissões de conta?
+* Verificou se há exigência de fiador? Veja também o nosso guia sobre [crédito sem fiador](/credito-sem-fiador/) e [dados necessários para a simulação do crédito habitação](/dados-necessarios-para-a-simulacao-do-credito-habitacao/).

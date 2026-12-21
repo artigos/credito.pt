@@ -16,11 +16,10 @@ Iremos dar-lhe a conhecer algumas das ferramentas disponíveis online e alguns s
 
 A diferença principal é o nível de detalhe. As ferramentas online estão disponíveis na internet, na maioria das vezes gratuitamente. As 5 ferramentas online mais recomendadas são as seguintes:
 
-* [Yahoo Finance](http://finance.yahoo.com): Excelente recurso para obter informação actualizada e documentos públicos.
-* [MorningStar](http://www.morningstar.com): Excelente site para obter informação sobre fundos mútuos (investimentos de uma companhia com vários investidores num portfólio que pode conter ações, títulos de crédito, obrigações e quaisquer fundos do mercado monetário), bem como ferramentas de investimento na bolsa.
-* [MarketWatch](http://www.marketwatch.com): Notícias do mercado das acções actualizadas ao minuto.
-* [Investing in Bonds](http://investinginbonds.com): Recurso para investidores em obrigações (valores mobiliários representativos de um empréstimo a médio ou a longo prazos).
-* O E-brokers também oferece ferramentas de investimento.Estas incluem o [ETrade](https://us.etrade.com/e/t/home), [Vanguard](http://www.vanguard.com) (para clientes), e os serviços online da [Morgan Stanley](http://www.morganstanley.com) (para clientes).
+* [Yahoo Finance](https://finance.yahoo.com): Excelente recurso para obter informação atualizada sobre mercados e empresas cotadas.
+* [Morningstar](https://www.morningstar.com): Plataforma de referência para analisar fundos de investimento, ETFs, ações e obrigações.
+* [MarketWatch](https://www.marketwatch.com): Notícias e dados dos mercados financeiros atualizados ao minuto.
+* [Banco de Portugal (Portal do Cliente Bancário)](https://clientebancario.bportugal.pt/): Recurso oficial em Portugal para comparar taxas, comissões e produtos financeiros regulados.
 
 ## Software de Investimento
 

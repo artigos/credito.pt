@@ -10,7 +10,7 @@ Recorrer a créditos é uma tendência que já se regista há algum tempo. No en
 
 Atualmente é normal que algumas pessoas tenham mais do que um ou dois créditos. Para esses casos foram criados os créditos consolidados que permitem reunir todos os créditos num só.
 
-Neste artigo vamos falhar-lhe um pouco sobre o caso do crédito consolidado partners finances. Está curioso sobre este tema?
+Neste artigo vamos falar-lhe um pouco sobre o caso do crédito consolidado Partners Finances. Está curioso sobre este tema?
 
 ## O que é a Partners Finances?
 
@@ -50,6 +50,4 @@ No site da Partners Finances existe uma opção designada de “cálculo de endi
 
 Caso tenha mais alguma dúvida pode esclarece-la ligando para o 707 101 500. Através desse número poderá falar diretamente com um funcionário da partners finances que o poderá ajudar com as suas questões.
 
-O que acha deste crédito consolidado? Parece-lhe uma boa solução? Partilhe connosco a sua opinião.
-
-<a href="https://action.metaffiliation.com/trk.php?mclic=P417644C32123D1"><img src="https://action.metaffiliation.com/trk.php?maff=P417644C32123D1"></a>
+O que acha deste crédito consolidado? Antes de avançar, compare sempre a TAEG e o MTIC de várias entidades autorizadas pelo Banco de Portugal e veja também o nosso guia [O que é o crédito consolidado?](/o-que-e-o-credito-consolidado/).
