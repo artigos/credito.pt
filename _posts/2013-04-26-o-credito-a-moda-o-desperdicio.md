@@ -2,6 +2,8 @@
 layout: default
 title: O crédito, a moda, o desperdício
 categories: pessoal
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

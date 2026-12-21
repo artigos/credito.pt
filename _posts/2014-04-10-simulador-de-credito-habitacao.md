@@ -1,29 +1,133 @@
 ---
 layout: default
 title: Simulador de crédito habitação
+description: "Simulador gratuito de crédito habitação em Portugal. Calcule a prestação mensal, Euribor + spread, LTV, total de juros e taxa de esforço em segundos."
 categories: [habitacao]
+last_modified_at: 2026-12-21
 ---
 
 # {{ page.title }}
 
-O crédito habitação é um passo muito importante na vida de quem o faz, uma vez que irá acarretar com ele muitas responsabilidades e despesas às quais não se podem falhar.  É claro que todas as pessoas ambicionam ter uma casa delas, concretizando assim um sonho, contudo é muito importante que escolham o melhor crédito habitação para que não sofram com esse novo passo nas suas vidas.
+Calcule abaixo a prestação mensal indicativa do seu [crédito habitação](/credito-habitacao/) em Portugal, o total de juros, o rácio de financiamento ([LTV](/siglas/#ltv)) e a [taxa de esforço (DSTI)](/siglas/#dsti). Os cálculos são feitos localmente no seu navegador, sem registo.
 
-Antes de escolher o crédito habitação é importante ter em consideração que independentemente o valor no qual a habitação está avaliada, as entidades financeiras apenas financiam até 80% desse valor, por isso não espere que o crédito pague a totalidade da sua nova habitação. Após escolher qual a habitação que quer adquirir e qual o valor em que ela está avaliada comece por escolher o melhor crédito, para isso poderá recorrer aos simuladores disponíveis online, dos diferentes bancos, para analisar todos os fatores envolventes, como juros a pagar, valor total do empréstimo, preço das prestações, entre outros fatores que deverão ser analisados.
+<div class="sim-box" id="sim-hab">
+  <div class="sim-grid">
+    <div class="sim-field">
+      <label for="sh-property">Valor do imóvel (€)</label>
+      <input id="sh-property" type="number" value="250000" min="30000" max="2000000" step="5000">
+    </div>
+    <div class="sim-field">
+      <label for="sh-loan">Montante a financiar (€)</label>
+      <input id="sh-loan" type="number" value="200000" min="10000" max="1500000" step="5000">
+    </div>
+    <div class="sim-field">
+      <label for="sh-years">Prazo (anos, máx. 40)</label>
+      <input id="sh-years" type="number" value="30" min="5" max="40" step="1">
+    </div>
+    <div class="sim-field">
+      <label for="sh-income">Rendimento líquido mensal (€)</label>
+      <input id="sh-income" type="number" value="2800" min="0" max="50000" step="100">
+    </div>
+    <div class="sim-field">
+      <label for="sh-euribor">Euribor / Taxa Base (%)</label>
+      <input id="sh-euribor" type="number" value="2.50" min="0" max="12" step="0.05">
+    </div>
+    <div class="sim-field">
+      <label for="sh-spread">Spread (%)</label>
+      <input id="sh-spread" type="number" value="0.75" min="0" max="6" step="0.05">
+    </div>
+  </div>
 
-Todas as entidades financeiras possuem neste momento um local na internet em que poderá pesquisar mais sobre cada um dos créditos, em que possui também uma zona específica para efetuar a simulação do crédito, mas para isso é necessário ter em sua posse alguns dados quer da própria habitação quer os seus. Poderá sempre dirigir-se aos balcões das diferentes entidades e pedir informações sobre os créditos, mas acabará por perder mais tempo e receberá a mesma informação.
+  <div class="sim-results" aria-live="polite">
+    <div class="sim-main-label">Prestação mensal estimada</div>
+    <div class="sim-main-value" id="sh-monthly">870,41 €</div>
 
-## O que precisa para a simulação do crédito?
+    <div class="sim-stats">
+      <div><span>TAN (Euribor + Spread)</span><strong id="sh-tan">3,25%</strong></div>
+      <div><span>Financiamento (LTV)</span><strong id="sh-ltv">80,0%</strong></div>
+      <div><span>Total de juros</span><strong id="sh-interest">113 349 €</strong></div>
+      <div><span>Taxa de esforço</span><strong id="sh-dsti">31,1%</strong></div>
+    </div>
 
-A simulação do crédito deverá ser o mais completa possível, isto é, quando for fazer a simulação tenha ao seu lado todos os dados da habitação e todos os seus dados pessoais, sendo que existem instituições que só podem o valor do imóvel, existem outras que perguntam muito mais informações, assim evita depois ter de andar à procura dos dados no momento da simulação. A quantidade dos dados que insere poderá ter influência na precisão do simulador, uma vez que terá uma análise completa do tipo de crédito que necessita, isto claro irá variar consoante a instituição bancária, por exemplo, em bancos como a CGD serão pedidas muitas informações sobre a habitação, enquanto em bancos como o Millennium BCP pedirão muito menos informações.
+    <p class="sim-note" id="sh-note">Perfil equilibrado dentro das referências do Banco de Portugal.</p>
+  </div>
 
-Em geral o que necessita ter ao seu lado no momento da simulação do seu crédito é:
+  <p class="sim-disclaimer">Simulação indicativa (amortização francesa, capital + juros). Não inclui seguros obrigatórios (vida e multirriscos), imposto do selo nem comissões bancárias. Consulte sempre a FINE de uma entidade autorizada.</p>
+</div>
 
-* Finalidade do crédito, ou seja, se será para compra, remodelações, compra com posterior arrendamento ou habitação secundária;
-* Valores da habitação: Qual o valor em que a habitação está avaliada, que estará a pedir à instituição, valor real da habitação;
-* Dados pessoas: Para este passo é necessário os dados pessoais dos clientes, ou seja, de quem vai pedir o crédito, no caso de um casal é necessário a informação de ambos;
-* Prazo de pagamento: Deverá saber em quantos anos quer pagar o crédito, por norma o aconselhado é 25 anos;
-* Condições do imóvel;
-* Localização do imóvel;
-* Rendimentos dos clientes;
+<script>
+(function () {
+  var eur = new Intl.NumberFormat('pt-PT', { style: 'currency', currency: 'EUR', minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  var eurInt = new Intl.NumberFormat('pt-PT', { style: 'currency', currency: 'EUR', minimumFractionDigits: 0, maximumFractionDigits: 0 });
+  var pct = new Intl.NumberFormat('pt-PT', { minimumFractionDigits: 1, maximumFractionDigits: 2 });
 
-Estes são os principais dados, que necessita de ter ao seu lado, sendo que alguns locais não necessitam de todos eles. Após realizar a simulação de crédito nos diferentes bancos, poderá escolher qual o que lhe oferece as melhores condições.
+  function get(id) { return document.getElementById(id); }
+  function val(id, fb) {
+    var n = parseFloat(String(get(id).value).replace(',', '.'));
+    return isNaN(n) ? fb : n;
+  }
+
+  function update() {
+    var property = Math.max(0, val('sh-property', 250000));
+    var loan = Math.max(0, val('sh-loan', 200000));
+    var years = Math.max(1, Math.min(40, val('sh-years', 30)));
+    var income = Math.max(0, val('sh-income', 2800));
+    var tan = Math.max(0, val('sh-euribor', 2.5)) + Math.max(0, val('sh-spread', 0.75));
+    var months = Math.round(years * 12);
+
+    var monthly = 0;
+    if (loan > 0 && months > 0) {
+      if (tan === 0) {
+        monthly = loan / months;
+      } else {
+        var r = (tan / 100) / 12;
+        var f = Math.pow(1 + r, months);
+        monthly = loan * (r * f) / (f - 1);
+      }
+    }
+
+    var totalInterest = Math.max(0, monthly * months - loan);
+    var ltv = property > 0 ? (loan / property) * 100 : 0;
+    var dsti = income > 0 ? (monthly / income) * 100 : 0;
+
+    get('sh-monthly').textContent = eur.format(monthly);
+    get('sh-tan').textContent = pct.format(tan) + '%';
+    get('sh-ltv').textContent = pct.format(ltv) + '%';
+    get('sh-interest').textContent = eurInt.format(totalInterest);
+    get('sh-dsti').textContent = income > 0 ? pct.format(dsti) + '%' : '-';
+
+    var note = get('sh-note');
+    note.className = 'sim-note';
+    if (ltv > 90) {
+      note.className = 'sim-note is-warn';
+      note.textContent = 'LTV de ' + pct.format(ltv) + '%: acima do limite geral de 90% do Banco de Portugal para HPP (salvo enquadramento na Garantia Pública Jovem até 35 anos).';
+    } else if (income > 0 && dsti > 40) {
+      note.className = 'sim-note is-danger';
+      note.textContent = 'Taxa de esforço de ' + pct.format(dsti) + '%: acima dos 40% recomendados. Considere aumentar a entrada ou ajustar o prazo.';
+    } else if (income > 0 && dsti > 35) {
+      note.className = 'sim-note is-warn';
+      note.textContent = 'Taxa de esforço de ' + pct.format(dsti) + '%: entre 35% e 40%. Simule também uma subida da Euribor (+1,5 p.p.).';
+    } else {
+      note.textContent = 'Perfil equilibrado: LTV de ' + pct.format(ltv) + '%' + (income > 0 ? ' e taxa de esforço de ' + pct.format(dsti) + '%.' : '.');
+    }
+  }
+
+  ['sh-property', 'sh-loan', 'sh-years', 'sh-income', 'sh-euribor', 'sh-spread'].forEach(function (id) {
+    get(id).addEventListener('input', update);
+  });
+  update();
+})();
+</script>
+
+## Regras do Banco de Portugal a ter em conta na simulação
+
+* **Limite de financiamento (LTV):** até **90%** do menor valor entre o preço de compra e a avaliação para habitação própria permanente (e até 80% para habitação secundária). Jovens até 35 anos elegíveis podem financiar até **100%** com [Garantia Pública no Crédito Habitação](/garantia-publica-credito-habitacao/).
+* **Prazo máximo consoante a idade:** até **40 anos** para mutuários com 30 anos ou menos, **37 anos** entre 30 e 35 anos, e **35 anos** acima de 35 anos.
+* **Taxa de esforço (DSTI):** os bancos testam a capacidade de pagamento com um acréscimo à taxa de juro (teste de stress), recomendando-se manter o total de prestações abaixo de 35% a 40% do rendimento líquido.
+* **Taxa variável, fixa ou mista:** a taxa variável depende da [Euribor](/taxas-euribor/) (3, 6 ou 12 meses) + spread; a taxa mista fixa a prestação durante os primeiros 2 a 5 anos antes de passar a variável.
+
+## O que preparar para pedir propostas oficiais (FINE)
+
+Quando avançar da simulação indicativa para pedidos formais junto de vários bancos, compare sempre a [TAEG](/siglas/#taeg) e o [MTIC](/siglas/#mtic) na [FINE](/siglas/#fine), incluindo seguros de vida e multirriscos dentro e fora do banco.
+
+Veja a lista completa de papéis pedidos na nossa [checklist de documentos para crédito habitação](/documentos-credito-habitacao/) e o guia [qual o melhor banco para pedir um crédito habitação](/qual-o-melhor-banco-para-pedir-um-credito-habitacao/).

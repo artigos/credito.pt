@@ -2,6 +2,8 @@
 layout: default
 title: O crédito nos provérbios
 categories: pessoal
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

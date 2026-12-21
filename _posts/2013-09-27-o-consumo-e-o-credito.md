@@ -2,6 +2,8 @@
 layout: default
 title: O consumo e o crédito
 categories: [pessoal]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

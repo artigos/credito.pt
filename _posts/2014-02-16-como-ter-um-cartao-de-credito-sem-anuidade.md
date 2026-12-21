@@ -2,6 +2,8 @@
 layout: default
 title: Como ter um cartão de crédito sem anuidade
 categories: [cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

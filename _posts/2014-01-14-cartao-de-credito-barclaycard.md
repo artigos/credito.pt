@@ -2,6 +2,8 @@
 layout: default
 title: Cartão de crédito Barclaycard
 categories: [cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

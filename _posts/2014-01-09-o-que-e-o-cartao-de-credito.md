@@ -2,6 +2,8 @@
 layout: default
 title: O que é o cartão de crédito?
 categories: [cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

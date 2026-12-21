@@ -2,6 +2,8 @@
 layout: default
 title: O cartão de crédito do PayPal - Já conhece?
 categories: [pessoal, automovel, habitacao, cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

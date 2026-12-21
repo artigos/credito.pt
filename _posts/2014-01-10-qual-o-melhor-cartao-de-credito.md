@@ -2,6 +2,8 @@
 layout: default
 title: Qual o melhor cartão de crédito?
 categories: [cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

@@ -2,6 +2,8 @@
 layout: default
 title: Análise das estratégias dos bancos nos jovens
 categories: pessoal
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

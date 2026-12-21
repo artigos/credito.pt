@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Simulador geral de crédito
+noindex: true
+sitemap: false
 ---
 
 #{{ page.title }}

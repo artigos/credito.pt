@@ -2,6 +2,8 @@
 layout: default
 title: Publicidade ao Crédito
 categories: [pessoal, automovel, habitacao, consolidado]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

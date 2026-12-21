@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Simulador da taxa de esforço
+noindex: true
+sitemap: false
 ---
 
 #{{ page.title }}

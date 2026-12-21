@@ -2,6 +2,8 @@
 layout: default
 title: Vantagens e desvantagens do cartão de crédito
 categories: [cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

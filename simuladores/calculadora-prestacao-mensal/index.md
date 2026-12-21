@@ -1,6 +1,8 @@
 ---
 layout: default
 title: Calculadora prestação mensal
+noindex: true
+sitemap: false
 ---
 
 #{{ page.title }}

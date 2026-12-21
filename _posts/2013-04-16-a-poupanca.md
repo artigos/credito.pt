@@ -2,6 +2,8 @@
 layout: default
 title: A poupança
 categories: pessoal
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

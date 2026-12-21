@@ -2,6 +2,8 @@
 layout: default
 title: Simulador de juros barclaycard
 categories: [cartao]
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

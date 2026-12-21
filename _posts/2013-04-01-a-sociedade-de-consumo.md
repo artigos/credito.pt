@@ -2,6 +2,8 @@
 layout: default
 title: A sociedade de consumo
 categories: pessoal
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

@@ -2,6 +2,8 @@
 layout: default
 title: O acessório e os bens de luxo
 categories: pessoal
+noindex: true
+sitemap: false
 ---
 
 # {{ page.title }}

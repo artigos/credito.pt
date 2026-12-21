@@ -7,7 +7,7 @@ overview: true
 
 ## Crédito Habitação
 
-Guias práticos sobre o crédito habitação em Portugal: como funcionam as [taxas Euribor](/taxas-euribor/), os limites de financiamento do Banco de Portugal (até 90% LTV em habitação própria permanente, ou até 100% com [Garantia Pública jovem](/garantia-publica-credito-habitacao/)), [documentos necessários](/documentos-credito-habitacao/), [amortização antecipada](/amortizacao-antecipada-credito-habitacao/) e [transferência de crédito](/transferencia-credito-habitacao/). Consulte também o nosso glossário de [siglas bancárias](/siglas/).
+Guias práticos sobre o crédito habitação em Portugal: experimente o [simulador de crédito habitação](/simulador-de-credito-habitacao/) e veja como funcionam as [taxas Euribor](/taxas-euribor/), os limites de financiamento do Banco de Portugal (até 90% LTV em habitação própria permanente, ou até 100% com [Garantia Pública jovem](/garantia-publica-credito-habitacao/)), [documentos necessários](/documentos-credito-habitacao/), [amortização antecipada](/amortizacao-antecipada-credito-habitacao/) e [transferência de crédito](/transferencia-credito-habitacao/). Consulte também o nosso glossário de [siglas bancárias](/siglas/).
 
 <span class="latest-article">Últimos artigos</span>
 
