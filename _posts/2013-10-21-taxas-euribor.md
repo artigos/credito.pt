@@ -3,6 +3,7 @@ layout: default
 title: Taxas Euribor
 description: "Saiba como funcionam as taxas Euribor a 3, 6 e 12 meses em Portugal, como são calculadas e qual o impacto na prestação do crédito habitação."
 categories: [habitacao]
+last_modified_at: 2026-12-21
 ---
 
 # {{ page.title }}

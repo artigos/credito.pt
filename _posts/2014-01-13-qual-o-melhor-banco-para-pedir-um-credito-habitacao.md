@@ -3,6 +3,7 @@ layout: default
 title: Qual o melhor banco para pedir um crédito habitação?
 description: "Saiba como escolher o melhor banco para crédito habitação em Portugal: compare FINE, TAEG, MTIC, spread, seguros fora do banco e taxa mista."
 categories: [habitacao]
+last_modified_at: 2026-12-21
 ---
 
 # {{ page.title }}

@@ -3,6 +3,7 @@ layout: default
 title: Crédito sem fiador
 description: "É possível pedir crédito sem fiador em Portugal? Conheça os requisitos dos bancos no crédito habitação e pessoal e como melhorar o seu perfil."
 categories: [pessoal, automovel, habitacao, consolidado]
+last_modified_at: 2026-12-21
 ---
 
 # {{ page.title }}

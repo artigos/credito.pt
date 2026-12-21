@@ -3,6 +3,7 @@ layout: default
 title: Crédito para obras
 description: "Conheça as opções de crédito para obras em Portugal: crédito pessoal para obras vs. crédito habitação para obras, taxas, prazos e documentos."
 categories: [habitacao, pessoal]
+last_modified_at: 2026-12-21
 ---
 
 # {{ page.title }}

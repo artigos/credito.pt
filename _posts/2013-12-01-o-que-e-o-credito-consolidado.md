@@ -3,6 +3,7 @@ layout: default
 title: O que é o crédito consolidado?
 description: "Perceba o que é o crédito consolidado em Portugal, como funciona, quais as vantagens e riscos no MTIC e o que comparar antes de juntar créditos."
 categories: [consolidado]
+last_modified_at: 2026-12-21
 ---
 
 # {{ page.title }}

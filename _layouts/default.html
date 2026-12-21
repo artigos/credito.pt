@@ -5,6 +5,9 @@
     {% include header.html %}
 
     <section>
+      {% if page.last_modified_at %}
+        <p style="margin-bottom: 8px;"><small>Atualizado em {{ page.last_modified_at | date: "%d/%m/%Y" }}</small></p>
+      {% endif %}
       {{ content }}
 
       <hr />
@@ -29,7 +32,7 @@
       <p>
         <small
           >© {{ site.time | date: '%Y' }} Crédito.pt - Informação independente. Não somos instituição nem intermediário de crédito registado no Banco de Portugal.
-          <a href="/privacidade/">Privacidade e Termos</a></small
+          <a href="/sobre/">Sobre</a> · <a href="/privacidade/">Privacidade e Termos</a></small
         >
       </p>
     </section>
