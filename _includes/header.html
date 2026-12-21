@@ -2,10 +2,6 @@
   <h1><a href="/">Crédito.pt</a></h1>
   <p><em>Informe-se antes de pedir</em></p>
 
-  <div class="header-banner">
-    {% include adsense.html %}
-  </div>
-
   <ul>
     <li><a href="{{ site.url }}/credito-pessoal">Crédito Pessoal</a></li>
     <li><a href="{{ site.url }}/credito-automovel">Crédito Automóvel</a></li>
@@ -13,4 +9,19 @@
     <li><a href="{{ site.url }}/credito-consolidado">Crédito Consolidado</a></li>
     <li><a href="{{ site.url }}/cartoes-de-credito">Cartões de Crédito</a></li>
   </ul>
+
+  {% unless page.url == "/404.html" %}
+  <div class="header-banner" style="margin-top: 16px;">
+    <!-- credito.pt-300x250 -->
+    <ins
+      class="adsbygoogle"
+      style="display:inline-block;width:300px;height:250px"
+      data-ad-client="ca-pub-1916739305935270"
+      data-ad-slot="5067153239"
+    ></ins>
+    <script>
+      (adsbygoogle = window.adsbygoogle || []).push({});
+    </script>
+  </div>
+  {% endunless %}
 </header>
